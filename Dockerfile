@@ -1,5 +1,5 @@
 # The relay: Bun to run it, FFmpeg to move the stream
-FROM oven/bun:1.4.0-alpine
+FROM oven/bun:1.4.5-alpine
 
 # FFmpeg as a static build rather than Alpine's, which is 6.1: that reports
 # no frame count for the stream it copies to YouTube, so there's no frame
